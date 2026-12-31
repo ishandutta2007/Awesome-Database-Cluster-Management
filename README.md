@@ -2,7 +2,13 @@
   <img src="assets/banner.svg" alt="Awesome Database and Cluster Management Banner" width="100%"/>
 </p>
 
-# Awesome Database & Cluster Management
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🗄️ Awesome Database & Cluster Management
 
 ## Top DBaaS Platforms, Kubernetes Database Operators & High-Availability Cluster Tools
 
@@ -20,23 +26,23 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
 
 
-
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Database-as-a-Service (DBaaS) and cloud database cluster management market is estimated at **$25B–$35B+ annually**, driven by multi-cloud adoption, Kubernetes-native stateful workloads, and serverless scaling. The sector is **moderately fragmented**: hyperscalers and public category leaders (MongoDB Atlas, Elastic, Confluent) command significant enterprise share, while specialized serverless, distributed SQL, and open-source-backed platforms compete aggressively on developer experience and cost efficiency.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -53,7 +59,7 @@ The global Database-as-a-Service (DBaaS) and cloud database cluster management m
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Open-source cloud-native distributed SQL database with built-in cluster orchestration, Raft consensus replication, and automated range rebalancing.
@@ -141,7 +147,7 @@ The global Database-as-a-Service (DBaaS) and cloud database cluster management m
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -159,7 +165,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -178,3 +184,13 @@ Star the repo if you find it useful!
 **Made for database administrators, SREs, platform engineers, and open-source builders.**  
 
 Let's make database and cluster management more open, resilient, and automated.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Cluster-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Cluster-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Database & Cluster Management**! If this curated list helped you evaluate a DBaaS platform or Kubernetes database operator, please **star ⭐, fork 🍴, and share 📣** this repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ff69b4?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
