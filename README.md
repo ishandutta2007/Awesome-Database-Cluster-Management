@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Database-as-a-Service (DBaaS) and cloud database cluster management market is estimated at **$25B–$35B+ annually**, driven by multi-cloud adoption, Kubernetes-native stateful workloads, and serverless scaling. The sector is **moderately fragmented**: hyperscalers and public category leaders (MongoDB Atlas, Elastic, Confluent) command significant enterprise share, while specialized serverless, distributed SQL, and open-source-backed platforms compete aggressively on developer experience and cost efficiency.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier Limit | Company Size (Revenue / Valuation) |
