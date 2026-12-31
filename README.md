@@ -63,131 +63,87 @@ The global Database-as-a-Service (DBaaS) and cloud database cluster management m
 
 ## Open-Source GitHub Projects
 
-
-
-- **[CloudNativePG](https://github.com)**  
-
-  CNCF-incubating open-source Kubernetes operator for PostgreSQL managing full cluster lifecycles, automated failover, rolling updates, and continuous backup to object storage.
-
-
-
-- **[Patroni](https://github.com)**  
-
-  Industry-standard open-source template for high-availability PostgreSQL cluster management leveraging etcd, Consul, or ZooKeeper for distributed consensus and automated failover.
-
-
-
-- **[Zalando Postgres Operator](https://github.com)**  
-
-  Battle-tested open-source Kubernetes operator creating and managing resilient PostgreSQL clusters backed by Patroni, Spilo, and PgBouncer.
-
-
-
-- **[Crunchy Postgres for Kubernetes (PGO)](https://github.com)**  
-
-  Enterprise-grade open-source Kubernetes operator automating declarative PostgreSQL cluster provisioning, disaster recovery, monitoring, and TLS security.
-
-
-
-- **[Vitess](https://github.com)**  
-
-  CNCF-graduated open-source database clustering system for horizontal scaling of MySQL with automated sharding, connection pooling, and online schema migrations.
-
-
-
-- **[Orchestrator](https://github.com)**  
-
-  Popular open-source MySQL high-availability and replication topology management tool supporting automated master failover and visual topology refactoring.
-
-
-
-- **[Elastic Cloud on Kubernetes (ECK)](https://github.com)**  
-
-  Official open-source operator extending Kubernetes APIs to deploy, orchestrate, scale, and upgrade Elasticsearch, Kibana, and Beats clusters cleanly.
-
-
-
-- **[OpenSearch Kubernetes Operator](https://github.com)**  
-
-  Open-source Kubernetes operator automating the provisioning, configuration, rolling upgrades, and scaling of OpenSearch and OpenSearch Dashboards clusters.
-
-
-
-- **[Strimzi](https://github.com)**  
-
-  CNCF-incubating open-source Kubernetes operator simplifying the deployment, scaling, and lifecycle management of production Apache Kafka clusters.
-
-
-
-- **[Percona Everest](https://github.com)**  
-
-  Open-source private DBaaS platform providing a unified web UI and API to provision and manage PostgreSQL, MySQL, and MongoDB clusters on Kubernetes.
-
-
-
-- **[KubeBlocks](https://github.com)**  
-
-  Open-source Kubernetes database control plane supporting unified lifecycle management, backup, and scaling across PostgreSQL, MySQL, Redis, Kafka, and ClickHouse.
-
-
-
-- **[ClickHouse Operator (Altinity)](https://github.com)**  
-
-  Leading open-source Kubernetes operator for creating, configuring, and managing distributed, replicated ClickHouse analytical clusters.
-
-
-
-- **[CockroachDB](https://github.com)**  
-
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Open-source cloud-native distributed SQL database with built-in cluster orchestration, Raft consensus replication, and automated range rebalancing.
 
+- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+  Modern, multi-threaded, shared-nothing in-memory data store fully compatible with Redis and Memcached APIs, delivering high-throughput clustering.
 
+- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+  Open-source, Linux Foundation-backed high-performance in-memory key-value store supporting clustering, replication, and high availability.
 
-- **[TiDB Operator](https://github.com)**  
+- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+  CNCF-graduated open-source database clustering system for horizontal scaling of MySQL with automated sharding, connection pooling, and online schema migrations.
 
-  Open-source Kubernetes operator automating deployment, scaling, auto-failover, and rolling upgrades for distributed TiDB HTAP clusters.
+- **[TiKV](https://github.com/tikv/tikv)** [![GitHub stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
+  CNCF-graduated distributed transactional key-value database powered by Raft consensus, serving as the storage engine for TiDB clusters.
 
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+  Open-source, high-performance distributed SQL database built for PostgreSQL compatibility, multi-region replication, and automated sharding.
 
+- **[Citus](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+  Open-source PostgreSQL extension that transforms Postgres into a distributed database with horizontal sharding, distributed query execution, and high availability.
 
-- **[PgBouncer](https://github.com)**  
+- **[FerretDB](https://github.com/FerretDB/FerretDB)** [![GitHub stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
+  Open-source MongoDB-compatible database proxy backed by PostgreSQL or SQLite clusters.
 
-  Lightweight, high-performance open-source connection pooler for PostgreSQL critical for stabilizing high-concurrency database clusters.
+- **[Patroni](https://github.com/zalando/patroni)** [![GitHub stars](https://img.shields.io/github/stars/zalando/patroni?style=social&color=white)](https://github.com/zalando/patroni/stargazers)  
+  Industry-standard open-source template for high-availability PostgreSQL cluster management leveraging etcd, Consul, or ZooKeeper for distributed consensus and automated failover.
 
-
-
-- **[ProxySQL](https://github.com)**  
-
+- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
   High-performance, protocol-aware open-source proxy for MySQL and MariaDB providing read/write splitting, query caching, and seamless failover routing.
 
+- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+  CNCF-incubating open-source Kubernetes operator for PostgreSQL managing full cluster lifecycles, automated failover, rolling updates, and continuous backup to object storage.
 
+- **[Strimzi](https://github.com/strimzi/strimzi-kafka-operator)** [![GitHub stars](https://img.shields.io/github/stars/strimzi/strimzi-kafka-operator?style=social&color=white)](https://github.com/strimzi/strimzi-kafka-operator/stargazers)  
+  CNCF-incubating open-source Kubernetes operator simplifying the deployment, scaling, and lifecycle management of production Apache Kafka clusters.
 
-- **[pgBackRest](https://github.com)**  
+- **[Orchestrator](https://github.com/openark/orchestrator)** [![GitHub stars](https://img.shields.io/github/stars/openark/orchestrator?style=social&color=white)](https://github.com/openark/orchestrator/stargazers)  
+  Popular open-source MySQL high-availability and replication topology management tool supporting automated master failover and visual topology refactoring.
 
+- **[Zalando Postgres Operator](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+  Battle-tested open-source Kubernetes operator creating and managing resilient PostgreSQL clusters backed by Patroni, Spilo, and PgBouncer.
+
+- **[Elastic Cloud on Kubernetes (ECK)](https://github.com/elastic/cloud-on-k8s)** [![GitHub stars](https://img.shields.io/github/stars/elastic/cloud-on-k8s?style=social&color=white)](https://github.com/elastic/cloud-on-k8s/stargazers)  
+  Official open-source operator extending Kubernetes APIs to deploy, orchestrate, scale, and upgrade Elasticsearch, Kibana, and Beats clusters cleanly.
+
+- **[KubeBlocks](https://github.com/apecloud/kubeblocks)** [![GitHub stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
+  Open-source Kubernetes database control plane supporting unified lifecycle management, backup, and scaling across PostgreSQL, MySQL, Redis, Kafka, and ClickHouse.
+
+- **[Crunchy Postgres for Kubernetes (PGO)](https://github.com/CrunchyData/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
+  Enterprise-grade open-source Kubernetes operator automating declarative PostgreSQL cluster provisioning, disaster recovery, monitoring, and TLS security.
+
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+  Lightweight, high-performance open-source connection pooler for PostgreSQL critical for stabilizing high-concurrency database clusters.
+
+- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
   Reliable, high-speed open-source PostgreSQL backup and restore solution supporting parallel compression, incremental backups, and S3/GCS repositories.
 
-
-
-- **[Autopilot / Stolon](https://github.com)**  
-
+- **[Stolon](https://github.com/sorintlab/stolon)** [![GitHub stars](https://img.shields.io/github/stars/sorintlab/stolon?style=social&color=white)](https://github.com/sorintlab/stolon/stargazers)  
   Cloud-native open-source PostgreSQL manager for high availability designed to run seamlessly inside containerized and Kubernetes environments.
 
+- **[TiDB Operator](https://github.com/pingcap/tidb-operator)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb-operator?style=social&color=white)](https://github.com/pingcap/tidb-operator/stargazers)  
+  Open-source Kubernetes operator automating deployment, scaling, auto-failover, and rolling upgrades for distributed TiDB HTAP clusters.
 
+- **[ClickHouse Operator (Altinity)](https://github.com/Altinity/clickhouse-operator)** [![GitHub stars](https://img.shields.io/github/stars/Altinity/clickhouse-operator?style=social&color=white)](https://github.com/Altinity/clickhouse-operator/stargazers)  
+  Leading open-source Kubernetes operator for creating, configuring, and managing distributed, replicated ClickHouse analytical clusters.
 
-### Additional Strong Open-Source Options
+- **[Supavisor](https://github.com/supabase/supavisor)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supavisor?style=social&color=white)](https://github.com/supabase/supavisor/stargazers)  
+  Scalable, multi-tenant cloud-native PostgreSQL connection pooler built in Elixir.
 
+- **[Percona Everest](https://github.com/percona/everest)** [![GitHub stars](https://img.shields.io/github/stars/percona/everest?style=social&color=white)](https://github.com/percona/everest/stargazers)  
+  Open-source private DBaaS platform providing a unified web UI and API to provision and manage PostgreSQL, MySQL, and MongoDB clusters on Kubernetes.
 
+- **[OpenSearch Kubernetes Operator](https://github.com/opensearch-project/opensearch-k8s-operator)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/opensearch-k8s-operator?style=social&color=white)](https://github.com/opensearch-project/opensearch-k8s-operator/stargazers)  
+  Open-source Kubernetes operator automating the provisioning, configuration, rolling upgrades, and scaling of OpenSearch and OpenSearch Dashboards clusters.
 
-- **[FerretDB](https://github.com)** for running open-source MongoDB-compatible workloads backed by PostgreSQL or SQLite clusters.
+- **[Moco](https://github.com/cybozu-go/moco)** [![GitHub stars](https://img.shields.io/github/stars/cybozu-go/moco?style=social&color=white)](https://github.com/cybozu-go/moco/stargazers)  
+  Lightweight open-source MySQL cluster management on Kubernetes using GTID-based semi-synchronous replication.
 
-- **[Valkey](https://github.com)** for open-source, Linux Foundation-backed high-performance in-memory key-value clustering and replication.
+### Additional Ecosystem Tools
 
-- **[Odyssey / Supavisor](https://github.com)** for scalable, multi-tenant cloud-native PostgreSQL connection pooling in Elixir.
-
-- **[Moco](https://github.com)** for lightweight open-source MySQL cluster management on Kubernetes using GTID-based semi-synchronous replication.
-
-- Many community **Terraform database cluster modules** and **Ansible Patroni/ClickHouse playbooks** for bare-metal and VM cluster automation.
-
-
+- Community **Terraform database cluster modules** and **Ansible Patroni/ClickHouse playbooks** for bare-metal and VM cluster automation.
 
 **Frameworks for building custom systems**: Combine **CloudNativePG** or **Patroni** (PostgreSQL HA) with **PgBouncer** (connection pooling), **pgBackRest** (S3 point-in-time recovery), **Strimzi** (Kafka clusters), and **Percona Everest** or **KubeBlocks** for a complete self-hosted DBaaS platform.
 
