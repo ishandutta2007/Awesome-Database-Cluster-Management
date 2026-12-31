@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elastic Cluster Management (Elastic Cloud)](https://elastic.co)**  
-
-  Centralized cluster orchestration and fleet management platform for Elasticsearch and Kibana featuring automated node scaling, hot-warm-cold tiering, and snapshot lifecycle policies.
-
-
-
-- **[MongoDB Atlas](https://mongodb.com)**  
-
-  Fully managed multi-cloud document database service automating replica set failover, horizontal sharding, continuous backups, and global cluster distribution.
-
-
-
-- **[PlanetScale](https://planetscale.com)**  
-
-  Serverless MySQL platform powered by Vitess offering non-blocking schema changes, database branching, automated sharding, and zero-downtime scaling.
-
-
-
-- **[CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Managed distributed SQL database providing automated multi-region survivability, Raft-based replication, self-healing node recovery, and elastic compute scaling.
-
-
-
-- **[Confluent Cloud](https://confluent.io)**  
-
-  Cloud-native Apache Kafka and Flink platform automating broker scaling, cluster linking, partition rebalancing, and multi-AZ high availability.
-
-
-
-- **[Aiven](https://aiven.io)**  
-
-  Multi-cloud managed data infrastructure platform orchestrating production clusters for PostgreSQL, Kafka, OpenSearch, ClickHouse, Valkey, and Cassandra.
-
-
-
-- **[Redis Cloud](https://redis.io)**  
-
-  Enterprise managed in-memory database service supporting Active-Active geo-distribution, sub-millisecond clustering, auto-tiering, and automated failover.
-
-
-
-- **[Neon](https://neon.tech)**  
-
-  Serverless PostgreSQL platform separating storage and compute to deliver instant copy-on-write database branching, autoscaling, and scale-to-zero efficiency.
-
-
-
-- **[Supabase](https://supabase.com)**  
-
-  Open-source-backed cloud backend platform providing managed PostgreSQL clusters, connection pooling (Supavisor), read replicas, and automated point-in-time recovery.
-
-
-
-- **[Crunchy Bridge (Crunchy Data)](https://crunchydata.com)**  
-
-  Fully managed enterprise PostgreSQL cloud service featuring automated high availability, zero-downtime upgrades, continuous WAL archiving, and compliance controls.
+| Platform | Description | Starting Price | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Elastic Cluster Management (Elastic Cloud)](https://elastic.co)** | Centralized cluster orchestration and fleet management platform for Elasticsearch and Kibana featuring automated node scaling, hot-warm-cold tiering, and snapshot lifecycle policies. | `$95/mo` (Standard) | 14-day free trial, full Elastic Cloud features, no CC required |
+| **[MongoDB Atlas](https://mongodb.com)** | Fully managed multi-cloud document database service automating replica set failover, horizontal sharding, continuous backups, and global cluster distribution. | `$9/mo` (Flex) / `$57/mo` (M10) | 512 MB storage, shared RAM, 500 max connections (M0 forever free) |
+| **[PlanetScale](https://planetscale.com)** | Serverless MySQL platform powered by Vitess offering non-blocking schema changes, database branching, automated sharding, and zero-downtime scaling. | `$39/mo` (Scaler Pro) | No free tier; $39/mo Scaler Pro includes 10 GB storage |
+| **[CockroachDB Cloud](https://cockroachlabs.com)** | Managed distributed SQL database providing automated multi-region survivability, Raft-based replication, self-healing node recovery, and elastic compute scaling. | `$1/mo` (Basic) / `$275/mo` (Dedicated) | 50M Request Units/mo, 10 GB storage (Basic forever free) |
+| **[Confluent Cloud](https://confluent.io)** | Cloud-native Apache Kafka and Flink platform automating broker scaling, cluster linking, partition rebalancing, and multi-AZ high availability. | `$0.11/hr` (Basic) / `~$730/mo` (Dedicated) | $400 free credit for 30 days, no CC required |
+| **[Aiven](https://aiven.io)** | Multi-cloud managed data infrastructure platform orchestrating production clusters for PostgreSQL, Kafka, OpenSearch, ClickHouse, Valkey, and Cassandra. | `$19/mo` (Startup) | Free plan (1 CPU, 1 GB RAM, 5 GB storage) + $300 30-day trial |
+| **[Redis Cloud](https://redis.io)** | Enterprise managed in-memory database service supporting Active-Active geo-distribution, sub-millisecond clustering, auto-tiering, and automated failover. | `$5/mo` (Fixed 100 MB) | 30 MB storage, 30 max connections (Forever free) |
+| **[Neon](https://neon.tech)** | Serverless PostgreSQL platform separating storage and compute to deliver instant copy-on-write database branching, autoscaling, and scale-to-zero efficiency. | `$19/mo` (Launch) | 0.5 GB storage, 190 compute hours/mo, 10 branches (Forever free) |
+| **[Supabase](https://supabase.com)** | Open-source-backed cloud backend platform providing managed PostgreSQL clusters, connection pooling (Supavisor), read replicas, and automated point-in-time recovery. | `$25/mo` (Pro) | 500 MB database, 50,000 MAU, 2 active projects (Forever free) |
+| **[Crunchy Bridge (Crunchy Data)](https://crunchydata.com)** | Fully managed enterprise PostgreSQL cloud service featuring automated high availability, zero-downtime upgrades, continuous WAL archiving, and compliance controls. | `$10/mo` (Hobby-2) | No free tier; starts at $10/mo Hobby-2 (512 MB RAM, 10 GB storage) |
 
 
 
