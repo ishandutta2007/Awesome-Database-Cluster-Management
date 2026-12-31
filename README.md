@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Database and Cluster Management Banner" width="100%"/>
+</p>
+
 # Awesome Database & Cluster Management
 
 ## Top DBaaS Platforms, Kubernetes Database Operators & High-Availability Cluster Tools
